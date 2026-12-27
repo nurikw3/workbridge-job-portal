@@ -62,7 +62,7 @@ html = f"""<!DOCTYPE html>
     height: 252mm;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: flex-start;
     text-align: center;
     page-break-after: always;
   }}
@@ -70,6 +70,7 @@ html = f"""<!DOCTYPE html>
     font-size: 10.5pt;
     letter-spacing: 0.04em;
     color: #333333;
+    margin-bottom: 22mm;
   }}
   .tp-top strong {{
     display: block;
@@ -324,7 +325,7 @@ html = f"""<!DOCTYPE html>
     </p>
   </div>
 
-  <div>
+  <div style="margin-top:auto;">
     <div class="tp-meta">
       <table>
         <tr><td class="lbl">Student Name</td><td>Nurassyl Beisenbek</td></tr>
