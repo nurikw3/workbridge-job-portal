@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <style>
+      .title { font-size: 16px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 11px; fill: #475569; }
+      .box { fill: #ffffff; stroke: #334155; stroke-width: 1.5; rx: 8; }
+      .hdr { fill: #1e293b; }
+      .hdr-text { font-size: 13px; font-weight: 700; fill: #f8fafc; }
+      .attr { font-size: 10.5px; fill: #1e293b; font-family: 'SF Mono', Menlo, Consolas, monospace; }
+      .pk { font-weight: 700; fill: #0f172a; }
+      .rel-line { stroke: #475569; stroke-width: 1.5; fill: none; }
+      .rel-mn { stroke: #0369a1; stroke-width: 1.6; stroke-dasharray: 6,4; fill: none; }
+      .card-bg { fill: #ffffff; stroke: #cbd5e1; stroke-width: 0.9; rx: 4; }
+      .card-mn-bg { fill: #f0f9ff; stroke: #7dd3fc; stroke-width: 0.9; rx: 4; }
+      .card-text { font-size: 10px; font-weight: 600; fill: #0f172a; }
+      .card-sub { font-size: 9px; fill: #475569; }
+      .card-mn-text { font-size: 10px; font-weight: 600; fill: #0c4a6e; }
+      .end-label { font-size: 10px; font-weight: 700; fill: #0f172a; }
+      .end-mn { font-size: 10px; font-weight: 700; fill: #0369a1; }
+      .legend-text { font-size: 10px; fill: #334155; }
+    </style>
+    <marker id="crow-end" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M 1 1 L 11 6 L 1 11 M 11 6 L 1 6" fill="none" stroke="#475569" stroke-width="1.3"/>
+    </marker>
+    <marker id="one-bar" viewBox="0 0 10 12" refX="2" refY="6" markerWidth="8" markerHeight="10" orient="auto">
+      <path d="M 4 1 L 4 11 M 7 1 L 7 11" fill="none" stroke="#475569" stroke-width="1.3"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1120" height="560" fill="#f8fafc"/>
+  <rect x="12" y="12" width="1096" height="536" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="36" y="42" class="title">Conceptual Entity–Relationship Diagram (ERD) — WorkBridge Job Portal</text>
+  <text x="36" y="60" class="subtitle">Database-independent domain model · 5 core entities · Cardinalities and numeric ranges on every relationship</text>
+
+  <!-- Relationship Connectors (drawn behind boxes) -->
+
+  <!-- 1. Company (1:N) Vacancy -->
+  <line x1="252" y1="168" x2="416" y2="168" class="rel-line"/>
+  <line x1="264" y1="160" x2="264" y2="176" stroke="#475569" stroke-width="1.4"/>
+  <text x="272" y="156" class="end-label">1</text>
+  <path d="M 416 168 L 404 161 M 416 168 L 404 175 M 404 168 L 416 168" stroke="#475569" stroke-width="1.4" fill="none"/>
+  <text x="380" y="156" class="end-label">0..N</text>
+  <rect x="292" y="138" width="84" height="32" class="card-bg"/>
+  <text x="334" y="152" text-anchor="middle" class="card-text">posts (1:N)</text>
+  <text x="334" y="164" text-anchor="middle" class="card-sub">0–200 / company</text>
+
+  <!-- 2. Vacancy (1:N) Application -->
+  <line x1="654" y1="168" x2="818" y2="168" class="rel-line"/>
+  <line x1="666" y1="160" x2="666" y2="176" stroke="#475569" stroke-width="1.4"/>
+  <text x="674" y="156" class="end-label">1</text>
+  <path d="M 818 168 L 806 161 M 818 168 L 806 175" stroke="#475569" stroke-width="1.4" fill="none"/>
+  <text x="782" y="156" class="end-label">0..N</text>
+  <rect x="690" y="138" width="92" height="32" class="card-bg"/>
+  <text x="736" y="152" text-anchor="middle" class="card-text">receives (1:N)</text>
+  <text x="736" y="164" text-anchor="middle" class="card-sub">0–2,000 / vacancy</text>
+
+  <!-- 3. Candidate (M:N) Vacancy [saves] -->
+  <path d="M 252 384 L 535 384 L 535 288" class="rel-mn"/>
+  <path d="M 252 384 L 264 377 M 252 384 L 264 391" stroke="#0369a1" stroke-width="1.4" fill="none"/>
+  <text x="268" y="374" class="end-mn">0..M</text>
+  <path d="M 535 288 L 528 300 M 535 288 L 542 300" stroke="#0369a1" stroke-width="1.4" fill="none"/>
+  <text x="545" y="308" class="end-mn">0..N</text>
+  <rect x="330" y="360" width="174" height="34" class="card-mn-bg"/>
+  <text x="417" y="374" text-anchor="middle" class="card-mn-text">saves (M:N)</text>
+  <text x="417" y="387" text-anchor="middle" class="card-sub">0–100 / candidate · 0–5,000 / vacancy</text>
+
+  <!-- 4. Candidate (1:N) Application -->
+  <path d="M 252 444 L 748 444 L 748 214 L 818 214" class="rel-line"/>
+  <line x1="264" y1="436" x2="264" y2="452" stroke="#475569" stroke-width="1.4"/>
+  <text x="272" y="434" class="end-label">1</text>
+  <path d="M 818 214 L 806 207 M 818 214 L 806 221" stroke="#475569" stroke-width="1.4" fill="none"/>
+  <text x="776" y="206" class="end-label">0..N</text>
+  <rect x="444" y="427" width="128" height="32" class="card-bg"/>
+  <text x="508" y="441" text-anchor="middle" class="card-text">submits (1:N)</text>
+  <text x="508" y="453" text-anchor="middle" class="card-sub">0–300 / candidate</text>
+
+  <!-- 5. Application (1:N) Interview -->
+  <line x1="943" y1="276" x2="943" y2="338" class="rel-line"/>
+  <line x1="935" y1="286" x2="951" y2="286" stroke="#475569" stroke-width="1.4"/>
+  <text x="955" y="291" class="end-label">1</text>
+  <path d="M 943 338 L 936 326 M 943 338 L 950 326" stroke="#475569" stroke-width="1.4" fill="none"/>
+  <text x="955" y="332" class="end-label">0..6</text>
+  <rect x="802" y="293" width="128" height="28" class="card-bg"/>
+  <text x="866" y="305" text-anchor="middle" class="card-text">includes (1:N)</text>
+  <text x="866" y="316" text-anchor="middle" class="card-sub">0–6 rounds / app</text>
+
+  <!-- ENTITY: Company -->
+  <g transform="translate(36, 92)">
+    <rect width="216" height="196" class="box"/>
+    <path d="M0,8 a8,8 0 0 1 8,-8 h200 a8,8 0 0 1 8,8 v26 h-216 z" class="hdr"/>
+    <text x="14" y="22" class="hdr-text">Company</text>
+    <text x="14" y="54" class="attr pk">PK  companyId</text>
+    <text x="14" y="72" class="attr">    name, slug</text>
+    <text x="14" y="90" class="attr">    industry, sizeBand</text>
+    <text x="14" y="108" class="attr">    headquartersCity, country</text>
+    <text x="14" y="126" class="attr">    website, logoUrl</text>
+    <text x="14" y="144" class="attr">    description, verified</text>
+    <text x="14" y="162" class="attr">    contactEmail</text>
+    <text x="14" y="180" class="attr">    createdAt, updatedAt</text>
+  </g>
+
+  <!-- ENTITY: Vacancy -->
+  <g transform="translate(416, 86)">
+    <rect width="238" height="202" class="box"/>
+    <path d="M0,8 a8,8 0 0 1 8,-8 h222 a8,8 0 0 1 8,8 v26 h-238 z" class="hdr"/>
+    <text x="14" y="22" class="hdr-text">Vacancy</text>
+    <text x="14" y="54" class="attr pk">PK  vacancyId</text>
+    <text x="14" y="72" class="attr">FK  companyId → Company</text>
+    <text x="14" y="90" class="attr">    title, city, workMode</text>
+    <text x="14" y="108" class="attr">    employmentType, level</text>
+    <text x="14" y="126" class="attr">    salaryMin, salaryMax, curr</text>
+    <text x="14" y="144" class="attr">    skills, requirements</text>
+    <text x="14" y="162" class="attr">    description, status</text>
+    <text x="14" y="180" class="attr">    publishedAt, expiresAt</text>
+    <text x="14" y="194" class="attr" fill="#64748b">    updatedAt</text>
+  </g>
+
+  <!-- ENTITY: Application -->
+  <g transform="translate(818, 92)">
+    <rect width="250" height="184" class="box"/>
+    <path d="M0,8 a8,8 0 0 1 8,-8 h234 a8,8 0 0 1 8,8 v26 h-250 z" class="hdr"/>
+    <text x="14" y="22" class="hdr-text">Application</text>
+    <text x="14" y="54" class="attr pk">PK  applicationId</text>
+    <text x="14" y="72" class="attr">FK  vacancyId → Vacancy</text>
+    <text x="14" y="90" class="attr">FK  candidateId → Candidate</text>
+    <text x="14" y="108" class="attr">    coverLetter, resumeUrl</text>
+    <text x="14" y="126" class="attr">    status (unique w/ FKs)</text>
+    <text x="14" y="144" class="attr">    statusHistory (events)</text>
+    <text x="14" y="162" class="attr">    appliedAt, updatedAt</text>
+  </g>
+
+  <!-- ENTITY: Candidate -->
+  <g transform="translate(36, 326)">
+    <rect width="216" height="186" class="box"/>
+    <path d="M0,8 a8,8 0 0 1 8,-8 h200 a8,8 0 0 1 8,8 v26 h-216 z" class="hdr"/>
+    <text x="14" y="22" class="hdr-text">Candidate</text>
+    <text x="14" y="54" class="attr pk">PK  candidateId</text>
+    <text x="14" y="72" class="attr">    fullName, email, phone</text>
+    <text x="14" y="90" class="attr">    city, headline, summary</text>
+    <text x="14" y="108" class="attr">    expectedSalary, openToWork</text>
+    <text x="14" y="126" class="attr">    skills, experience</text>
+    <text x="14" y="144" class="attr">    education, resumeUrl</text>
+    <text x="14" y="162" class="attr">    createdAt, updatedAt</text>
+  </g>
+
+  <!-- ENTITY: Interview -->
+  <g transform="translate(818, 338)">
+    <rect width="250" height="174" class="box"/>
+    <path d="M0,8 a8,8 0 0 1 8,-8 h234 a8,8 0 0 1 8,8 v26 h-250 z" class="hdr"/>
+    <text x="14" y="22" class="hdr-text">Interview</text>
+    <text x="14" y="54" class="attr pk">PK  interviewId</text>
+    <text x="14" y="72" class="attr">FK  applicationId → Application</text>
+    <text x="14" y="90" class="attr">    round (1..6), type</text>
+    <text x="14" y="108" class="attr">    interviewerName</text>
+    <text x="14" y="126" class="attr">    scheduledAt, durationMin</text>
+    <text x="14" y="144" class="attr">    meetingUrl, outcome</text>
+    <text x="14" y="162" class="attr">    feedback</text>
+  </g>
+
+  <!-- Legend -->
+  <g transform="translate(300, 494)">
+    <line x1="0" y1="10" x2="30" y2="10" class="rel-line"/>
+    <text x="38" y="14" class="legend-text">One-to-many (1:N) relationship</text>
+    <line x1="215" y1="10" x2="245" y2="10" class="rel-mn"/>
+    <text x="253" y="14" class="legend-text">Many-to-many (M:N) relationship</text>
+  </g>
+</svg>

@@ -1,0 +1,60 @@
+{
+  "_id": { "$oid": "673a21004b8e2c001a9c3001" },
+  "vacancy": {
+    "_id": { "$oid": "673a1f004b8e2c001a9c1001" },
+    "title": "Senior Backend Engineer (Go / MongoDB)",
+    "city": "Almaty",
+    "companyName": "SteppePay Technologies"
+  },
+  "candidate": {
+    "_id": { "$oid": "673a20104b8e2c001a9c2001" },
+    "fullName": "Amina Nurlanova",
+    "headline": "Senior Go & Distributed Systems Engineer",
+    "city": "Almaty",
+    "skills": ["Go", "MongoDB", "Docker", "Kafka"]
+  },
+  "coverLetter": "I have built high-load Go services on MongoDB and Kafka for the past five years and would love to help scale SteppePay's settlement platform.",
+  "resumeUrl": "https://cdn.workbridge.kz/resumes/amina-nurlanova-2026.pdf",
+  "status": "interview",
+  "statusHistory": [
+    {
+      "status": "submitted",
+      "changedAt": { "$date": "2026-12-14T10:15:00Z" },
+      "changedBy": "candidate"
+    },
+    {
+      "status": "screening",
+      "changedAt": { "$date": "2026-12-16T09:00:00Z" },
+      "changedBy": "recruiter"
+    },
+    {
+      "status": "interview",
+      "changedAt": { "$date": "2026-12-19T13:40:00Z" },
+      "changedBy": "recruiter"
+    }
+  ],
+  "interviews": [
+    {
+      "round": 1,
+      "type": "hr_screen",
+      "interviewerName": "Dana Akhmetova",
+      "scheduledAt": { "$date": "2026-12-18T11:00:00Z" },
+      "durationMin": 30,
+      "meetingUrl": "https://meet.steppepay.kz/hr-673a2100",
+      "outcome": "passed",
+      "feedback": "Strong communication, clear motivation, salary expectations match band."
+    },
+    {
+      "round": 2,
+      "type": "technical",
+      "interviewerName": "Yerlan Kassymov",
+      "scheduledAt": { "$date": "2026-12-28T15:00:00Z" },
+      "durationMin": 60,
+      "meetingUrl": "https://meet.steppepay.kz/tech-673a2100",
+      "outcome": "pending",
+      "feedback": null
+    }
+  ],
+  "appliedAt": { "$date": "2026-12-14T10:15:00Z" },
+  "updatedAt": { "$date": "2026-12-22T10:05:00Z" }
+}

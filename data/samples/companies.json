@@ -1,0 +1,17 @@
+{
+  "_id": { "$oid": "673a1e104b8e2c001a9c0001" },
+  "name": "SteppePay Technologies",
+  "slug": "steppepay-technologies",
+  "industry": "FinTech",
+  "sizeBand": "201-500",
+  "headquartersCity": "Almaty",
+  "country": "KZ",
+  "website": "https://steppepay.kz",
+  "logoUrl": "https://cdn.workbridge.kz/logos/steppepay-technologies.png",
+  "description": "Digital payments and merchant acquiring platform serving small and medium businesses across Kazakhstan and Central Asia.",
+  "verified": true,
+  "openVacanciesCount": 14,
+  "contactEmail": "careers@steppepay.kz",
+  "createdAt": { "$date": "2024-03-12T09:15:00Z" },
+  "updatedAt": { "$date": "2026-12-20T14:30:00Z" }
+}

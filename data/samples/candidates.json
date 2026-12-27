@@ -1,0 +1,45 @@
+{
+  "_id": { "$oid": "673a20104b8e2c001a9c2001" },
+  "fullName": "Amina Nurlanova",
+  "email": "amina.nurlanova@example.kz",
+  "phone": "+77015551234",
+  "city": "Almaty",
+  "headline": "Senior Go & Distributed Systems Engineer",
+  "summary": "Backend engineer with 5 years of experience building payment APIs, event-driven pipelines, and high-availability MongoDB services.",
+  "expectedSalary": {
+    "min": 1300000,
+    "currency": "KZT"
+  },
+  "skills": ["Go", "MongoDB", "Docker", "Kafka", "PostgreSQL", "Kubernetes"],
+  "experience": [
+    {
+      "companyName": "NomadCloud LLP",
+      "role": "Senior Software Engineer",
+      "startYear": 2023,
+      "endYear": null,
+      "isCurrent": true
+    },
+    {
+      "companyName": "QazaqDigital",
+      "role": "Backend Engineer",
+      "startYear": 2021,
+      "endYear": 2023,
+      "isCurrent": false
+    }
+  ],
+  "education": [
+    {
+      "institution": "Astana IT University",
+      "degree": "BSc Software Engineering",
+      "graduationYear": 2021
+    }
+  ],
+  "resumeUrl": "https://cdn.workbridge.kz/resumes/amina-nurlanova-2026.pdf",
+  "savedVacancyIds": [
+    { "$oid": "673a1f004b8e2c001a9c1001" },
+    { "$oid": "673a1f004b8e2c001a9c1014" }
+  ],
+  "openToWork": true,
+  "createdAt": { "$date": "2025-05-18T12:00:00Z" },
+  "updatedAt": { "$date": "2026-12-21T16:45:00Z" }
+}

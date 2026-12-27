@@ -1,0 +1,36 @@
+{
+  "_id": { "$oid": "673a1f004b8e2c001a9c1001" },
+  "company": {
+    "_id": { "$oid": "673a1e104b8e2c001a9c0001" },
+    "name": "SteppePay Technologies",
+    "logoUrl": "https://cdn.workbridge.kz/logos/steppepay-technologies.png",
+    "verified": true
+  },
+  "title": "Senior Backend Engineer (Go / MongoDB)",
+  "city": "Almaty",
+  "workMode": "hybrid",
+  "employmentType": "full-time",
+  "experienceLevel": "senior",
+  "salary": {
+    "min": 1200000,
+    "max": 1600000,
+    "currency": "KZT",
+    "period": "monthly",
+    "isGross": false
+  },
+  "skills": ["Go", "MongoDB", "Kafka", "Docker", "gRPC"],
+  "description": "Design and maintain high-throughput payment settlement microservices, optimize MongoDB queries and indexes, and collaborate closely with product and security teams.",
+  "requirements": [
+    "4+ years of production backend development in Go",
+    "Hands-on experience with MongoDB schema design and indexing",
+    "Strong understanding of distributed systems and Kafka"
+  ],
+  "status": "active",
+  "stats": {
+    "applicationsCount": 42,
+    "viewsCount": 1180
+  },
+  "publishedAt": { "$date": "2026-12-10T08:00:00Z" },
+  "expiresAt": { "$date": "2027-01-10T08:00:00Z" },
+  "updatedAt": { "$date": "2026-12-26T11:20:00Z" }
+}
