@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
 """Build minimalist monochrome academic docs/a3/report.html."""
+import base64
 from html import escape
 from pathlib import Path
 
 ROOT = Path("/Users/nurasyk/.gemini/antigravity/scratch/job-portal-a3")
 DOCS = ROOT / "docs" / "a3"
 SAMPLES = ROOT / "data" / "samples"
+
+logo_b64 = base64.b64encode((DOCS / "aitu_logo.png").read_bytes()).decode("ascii")
+logo_uri = f"data:image/png;base64,{logo_b64}"
 
 erd_svg = (DOCS / "erd.svg").read_text(encoding="utf-8")
 crd_svg = (DOCS / "crd.svg").read_text(encoding="utf-8")
@@ -305,7 +309,7 @@ html = f"""<!DOCTYPE html>
 <!-- ==================== TITLE PAGE ==================== -->
 <div class="title-page">
   <div class="tp-top">
-    <strong>Astana IT University</strong>
+    <img src="{logo_uri}" alt="Astana IT University" style="height:26mm; width:auto; display:block; margin:0 auto 10px auto; filter:grayscale(100%) contrast(1.08);">
     Advanced Databases (NoSQL)
   </div>
 
